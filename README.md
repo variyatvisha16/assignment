@@ -1,2 +1,2 @@
 # assignment
-This is my first gitub Repositry
+This is my first gitub Repositry.
